@@ -63,10 +63,16 @@ AIの支援を受けつつも、実データでの動作検証を重ねながら
 ## 使い方
 
 - [クイックスタート](Quick-Start) — まずはこちらから（追加設定なしで、すぐ試せる最小限の流れ）
-- [凝った使い方① 意味翻訳・音訳分解・簡易名前解決](Advanced-Usage-Meaning-Translit)
-- [凝った使い方② 〔Beta〕ローカルLLM翻訳](Advanced-Usage-Local-LLM)
-- [凝った使い方③ 〔Beta〕生成AI翻訳（クラウド）](Advanced-Usage-Cloud-AI)
-- [既知の制限事項](Known-Limitations)
+- [意味翻訳・音訳分解・簡易名前解決](Advanced-Usage-Meaning-Translit)
+- 〔Beta〕[ローカルLLM翻訳](Advanced-Usage-Local-LLM)
+- 〔Beta〕[生成AI翻訳（クラウド）](Advanced-Usage-Cloud-AI)
+
+## 既知の制限事項
+
+SkyPatcher等、SKSEプラグインが実行時にアイテム名を書き換える方式のMOD（ESP/ESMを書き換えず、ゲーム起動時にメモリ上でレコードをパッチする仕組み）については、本ツールおよびDSD・xTranslatorを含む、静的ファイル解析ベースの翻訳ツール全般で、原理的に検知・翻訳できません。
+該当MOD側が日本語化に対応していない場合、その名称は原文のまま表示されます。
+
+**例**: Sentinel - An Equipment Overhaul — SkyPatcherでアイテム名を動的に上書きしています。Fur ArmorがFur Coatになるなど。
 
 ## ダウンロード・ソースコード・ライセンス
 

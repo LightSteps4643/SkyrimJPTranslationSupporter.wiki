@@ -1,6 +1,6 @@
 # 凝った使い方② — 〔Beta機能〕ローカルLLM翻訳
 
-[凝った使い方①](Advanced-Usage-Meaning-Translit)でも解決できなかった候補を、お手元のローカルLLM（[Ollama](https://ollama.com/)等）に翻訳させる機能です。
+[意味翻訳・音訳分解・簡易名前解決](Advanced-Usage-Meaning-Translit)でも解決できなかった候補を、お手元のローカルLLM（[Ollama](https://ollama.com/)等）に翻訳させる機能です。
 
 1. 事前に、Ollamaのインストール、好みのモデルの導入をしておいてください。
 

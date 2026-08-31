@@ -26,6 +26,6 @@
 
 ## さらに翻訳を進めたい場合
 
-- [凝った使い方① 意味翻訳・音訳分解・簡易名前解決](Advanced-Usage-Meaning-Translit) — バニラコーパスの完全一致だけでは訳せない語彙も自動で埋めたい場合
-- [凝った使い方② 〔Beta〕ローカルLLM翻訳](Advanced-Usage-Local-LLM)
-- [凝った使い方③ 〔Beta〕生成AI翻訳（クラウド）](Advanced-Usage-Cloud-AI) — より高品質な翻訳が必要な場合
+- [意味翻訳・音訳分解・簡易名前解決](Advanced-Usage-Meaning-Translit) — バニラコーパスの完全一致だけでは訳せない語彙も自動で埋めたい場合
+- 〔Beta〕[ローカルLLM翻訳](Advanced-Usage-Local-LLM)
+- 〔Beta〕[生成AI翻訳（クラウド）](Advanced-Usage-Cloud-AI) — より高品質な翻訳が必要な場合
