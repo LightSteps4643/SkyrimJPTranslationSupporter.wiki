@@ -1,10 +1,11 @@
 **[Skyrim JP Translation Supporter](Home)**
 
 - [概要 ―どんなツール？―](Home)
-- [クイックスタート](Quick-Start)
-- [意味翻訳・音訳分解・簡易名前解決](Advanced-Usage-Meaning-Translit)
-- [ローカルLLM翻訳](Advanced-Usage-Local-LLM)
-- [生成AI翻訳（クラウド）](Advanced-Usage-Cloud-AI)
+- マニュアル
+	- [クイックスタート](Quick-Start)
+	- [意味翻訳・音訳分解・簡易名前解決](Advanced-Usage-Meaning-Translit)
+	- [ローカルLLM翻訳](Advanced-Usage-Local-LLM)
+	- [生成AI翻訳（クラウド）](Advanced-Usage-Cloud-AI)
 
 ---
 
