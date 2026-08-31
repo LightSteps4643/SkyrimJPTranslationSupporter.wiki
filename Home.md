@@ -6,17 +6,17 @@ Skyrim SEの各種プラグインを、Mod Organizer 2 (MO2) のロードオー�
 100を超えるMODを導入していると、「どのMODがどこまで翻訳済みか」を把握するだけでも大変ですし、個別にxTranslatorを実行するのもかなりの手間です。<br>
 また、翻訳済みのMODであっても、別のMODの上書きによって、英語に戻ってしまうケースも多々あります。
 
-本ツールはロードオーダー全体を読み込み、既存のDSD翻訳・コミュニティ翻訳（xTranslator形式）・バニラ公式訳と突き合わせて「最終的に何が未翻訳か」を自動で洗い出し、複数の手法で翻訳を進めます。
+**本ツールはロードオーダー全体を読み込み、既存のDSD翻訳・コミュニティ翻訳（xTranslator形式）・バニラ公式訳と突き合わせて「最終的に何が未翻訳か」を自動で洗い出し、複数の手法で翻訳を進めます。**
 
 xTranslatorのようなMOD単位の翻訳エディタではなく、ロードオーダー全体を対象にした「接着剤・オーケストレーション層」という位置づけです。<br>
 既存の翻訳資産を最大限活かしつつ、足りない部分を自動解決ロジックや〔Beta〕AI翻訳で補う、という設計です。
 
 ## 主な特長
 
-- MOD横断でロードオーダー全体の翻訳状況を自動把握
+- **MOD横断でロードオーダー全体の翻訳状況を自動把握**
 - 出力はDSD形式で、ESP非改変・非破壊・導入や削除が容易
-- 既存のDSD翻訳・xTranslatorコミュニティ翻訳ファイルを自動的に取り込み、MOD上書きにより英語に戻ってしまっているケースも日本語に再翻訳する
-- [Skyrim Special Edition Mod データベース](https://skyrimspecialedition.2game.info)等で公開されているxTranslator用の翻訳ファイルを`Translation/import`フォルダに置いておくだけで、個別にxTranslatorを実行することなく、一括でDSDファイルとして生成・反映できる
+- **既存のDSD翻訳・xTranslatorコミュニティ翻訳ファイルを自動的に取り込み、MOD上書きにより英語に戻ってしまっているケースも日本語に再翻訳する**
+- **[Skyrim Special Edition Mod データベース](https://skyrimspecialedition.2game.info)等で公開されているxTranslator用の翻訳ファイルを`Translation/import`フォルダに置いておくだけで、個別にxTranslatorを実行することなく、一括でDSDファイルとして生成・反映できる**
 - 複数の自動解決手法（[意味翻訳・音訳分解・簡易名前解決](Advanced-Usage-Meaning-Translit)）で、一定の翻訳をカバー
 - 〔Beta〕[生成AI翻訳（クラウド）](Advanced-Usage-Cloud-AI)・[ローカルLLM翻訳](Advanced-Usage-Local-LLM)で、自動解決できなかった候補もさらに埋められる
 
