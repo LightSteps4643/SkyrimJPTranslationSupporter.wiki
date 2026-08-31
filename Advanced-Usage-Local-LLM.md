@@ -18,7 +18,7 @@
 2. 「設定」で「ローカルLLM エンドポイント」（既定: `http://localhost:11434/v1/chat/completions`、Ollamaの既定値）と「ローカルLLM モデル名」を指定します。<br>「ローカルLLMモデル名」は、1.で導入したモデル名を入力します。
 3. メイン画面で「Beta機能: ローカルLLM翻訳」にチェックを入れます。<br>うまく動いていればチェックできます（接続テスト機能あり）。<br>何らかのエラーが出る場合、設定やOllama・モデルの導入状況を確認してください。
 
-   ![ローカルLLM設定チェックボックス](pic/MO2_load_and_init_localLLM_checled.png)
+   ![ローカルLLM設定チェックボックス](pic/MO2_load_and_init_localLLM_checked.png)
 
 4. 「翻訳実行」を押すと、ローカルLLMを用いた翻訳を実行します。<br>あとは[クイックスタート](Quick-Start)と同じ流れです。
 
