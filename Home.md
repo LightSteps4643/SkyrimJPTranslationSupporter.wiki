@@ -1,14 +1,14 @@
 # Skyrim JP Translation Supporter (SJPTS)
 
-Skyrim SEの各種プラグインを、Mod Organizer 2 (MO2) のロードオーダー全体でまとめて日本語化する作業を支援するツールです。
+Skyrim SEの各種プラグインを、Mod Organizer 2 (MO2) のロードオーダー全体でまとめて日本語化する作業を支援するツールです。<br>
 [DSD (Dynamic String Distributor)](https://www.nexusmods.com/skyrimspecialedition/mods/107676) 向けの翻訳ファイルを、ESP/ESMを一切改変せずに生成します。
 
-100を超えるMODを導入していると、「どのMODがどこまで翻訳済みか」を把握するだけでも大変ですし、個別にxTranslatorを実行するのもかなりの手間です。
+100を超えるMODを導入していると、「どのMODがどこまで翻訳済みか」を把握するだけでも大変ですし、個別にxTranslatorを実行するのもかなりの手間です。<br>
 また、翻訳済みのMODであっても、別のMODの上書きによって、英語に戻ってしまうケースも多々あります。
 
 本ツールはロードオーダー全体を読み込み、既存のDSD翻訳・コミュニティ翻訳（xTranslator形式）・バニラ公式訳と突き合わせて「最終的に何が未翻訳か」を自動で洗い出し、複数の手法で翻訳を進めます。
 
-xTranslatorのようなMOD単位の翻訳エディタではなく、ロードオーダー全体を対象にした「接着剤・オーケストレーション層」という位置づけです。
+xTranslatorのようなMOD単位の翻訳エディタではなく、ロードオーダー全体を対象にした「接着剤・オーケストレーション層」という位置づけです。<br>
 既存の翻訳資産を最大限活かしつつ、足りない部分を自動解決ロジックや〔Beta〕AI翻訳で補う、という設計です。
 
 ## 主な特長
@@ -20,15 +20,15 @@ xTranslatorのようなMOD単位の翻訳エディタではなく、ロードオ
 - 複数の自動解決手法（[意味翻訳・音訳分解・簡易名前解決](Advanced-Usage-Meaning-Translit)）で、一定の翻訳をカバー
 - 〔Beta〕[生成AI翻訳（クラウド）](Advanced-Usage-Cloud-AI)・[ローカルLLM翻訳](Advanced-Usage-Local-LLM)で、自動解決できなかった候補もさらに埋められる
 
-**対応言語は英語→日本語のみです。**
+**対応言語は英語→日本語のみです。**<br>
 意味合成・音訳等の内部ロジックが日本語文法・カタカナ表記に強く依存した設計のため、他言語への翻訳は現状サポートしていません。
 
-本ツールは、[Claude Code](https://www.anthropic.com/claude-code)（Anthropic社のAIコーディングエージェント）、および[houseCARL](https://www.nexusmods.com/skyrimspecialedition/mods/181738)（Skyrimロードオーダーのデータ層を扱うMCPツール）を活用した「バイブコーディング」で開発しています。
+本ツールは、[Claude Code](https://www.anthropic.com/claude-code)（Anthropic社のAIコーディングエージェント）、および[houseCARL](https://www.nexusmods.com/skyrimspecialedition/mods/181738)（Skyrimロードオーダーのデータ層を扱うMCPツール）を活用した「バイブコーディング」で開発しています。<br>
 AIの支援を受けつつも、実データでの動作検証を重ねながら開発を進めています。
 
 ## 重要 — 本ツールの目的
 
-本ツールは、「未翻訳の英文を自動的に翻訳することを主目的にしたツール」**ではありません**。
+本ツールは、「未翻訳の英文を自動的に翻訳することを主目的にしたツール」**ではありません**。<br>
 主な目的は以下です。
 
 - ロードオーダー全体を通して、未翻訳の部分・件数・割合を確認すること
@@ -69,10 +69,10 @@ AIの支援を受けつつも、実データでの動作検証を重ねながら
 
 ## 既知の制限事項
 
-SkyPatcher等、SKSEプラグインが実行時にアイテム名を書き換える方式のMOD（ESP/ESMを書き換えず、ゲーム起動時にメモリ上でレコードをパッチする仕組み）については、本ツールおよびDSD・xTranslatorを含む、静的ファイル解析ベースの翻訳ツール全般で、原理的に検知・翻訳できません。
+SkyPatcher等、SKSEプラグインが実行時にアイテム名を書き換える方式のMOD（ESP/ESMを書き換えず、ゲーム起動時にメモリ上でレコードをパッチする仕組み）については、本ツールおよびDSD・xTranslatorを含む、静的ファイル解析ベースの翻訳ツール全般で、原理的に検知・翻訳できません。<br>
 該当MOD側が日本語化に対応していない場合、その名称は原文のまま表示されます。
 
-**例**: Sentinel - An Equipment Overhaul — SkyPatcherでアイテム名を動的に上書きしています。Fur ArmorがFur Coatになるなど。
+**例**: Sentinel - An Equipment Overhaul — SkyPatcherでアイテム名を動的に上書きしています。<br>Fur ArmorがFur Coatになるなど。
 
 ## ダウンロード・ソースコード・ライセンス
 
@@ -86,6 +86,6 @@ SkyPatcher等、SKSEプラグインが実行時にアイテム名を書き換え
 
 X (Twitter): [@LightSteps4643](https://x.com/LightSteps4643)
 
-本ツールは、私にとって初めてのSkyrim向けMOD・ツール制作です。
-勝手が分かっていない部分も多いかと思いますので、至らない点があればご指摘いただけると助かります。
+本ツールは、私にとって初めてのSkyrim向けMOD・ツール制作です。<br>
+勝手が分かっていない部分も多いかと思いますので、至らない点があればご指摘いただけると助かります。<br>
 不慣れゆえにご迷惑・お手間をおかけしてしまうこともあるかもしれませんが、何卒ご容赦いただけますと幸いです。
