@@ -2,7 +2,7 @@
 
 まずは追加設定なしで、すぐ試せる最小限の流れです。
 
-1. 本体をお好きな場所に展開し、フォルダ直下の**「SkyrimJPStringPatcherGui.exe」**から起動します
+1. 本体をお好きな場所に展開し、フォルダ直下の**「Skyrim_JP_Translation_Supporter.exe」**から起動します
 2. メニューの「設定」から、MO2インスタンスフォルダを指定します
 3. 「MO2再読込＆初期化」を押すと、ロードオーダーを読み込み、プラグインごとの翻訳状況（全体件数・未翻訳件数・翻訳率）が一覧表示されます
 4. （任意・おすすめ）[Skyrim Special Edition Mod データベース](https://skyrimspecialedition.2game.info)等で公開されているxTranslator用の翻訳ファイル（.xml）をお持ちの場合、`Translation/import`フォルダに置いてから「MO2再読込＆初期化」をやり直すと、自動的に取り込まれます。該当MODについて、個別にxTranslatorを起動してインポート作業をする必要はありません。
