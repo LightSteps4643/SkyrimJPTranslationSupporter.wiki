@@ -41,9 +41,9 @@ AIの支援を受けつつも、実データでの動作検証を重ねながら
 
 「ワンボタンで全部翻訳されます！」とか「高品質な翻訳ができます！」といったツールではありません。
 
-「いっぱいMODを導入したけどどれが翻訳済みでどれが未翻訳だったかわからないな～」
-「ちまちま日本語化してたけど数が多くてめんどくさいな～」
-「せっかく日本語化したのにMOD追加したら英語になっちゃったな～どこからどこまで上書きされちゃったかもわからないな～」
+「いっぱいMODを導入したけどどれが翻訳済みでどれが未翻訳だったかわからないな～」<br>
+「ちまちま日本語化してたけど数が多くてめんどくさいな～」<br>
+「せっかく日本語化したのにMOD追加したら英語になっちゃったな～どこからどこまで上書きされちゃったかもわからないな～」<br>
 「ローカルLLMとかAI翻訳させたいけど、プロンプト作るの面倒だな～」
 
 といった作者個人の課題を解決するために作成しています。
@@ -57,8 +57,10 @@ AIの支援を受けつつも、実データでの動作検証を重ねながら
 
 ### 〔Beta機能を使う場合のみ、追加で必要〕
 
-- ローカルLLM翻訳: [Ollama](https://ollama.com/) ＋ 翻訳モデル（gemma3:12bモデルで本ツールの開発時点で実機検証済み）→ 詳細は[ローカルLLM翻訳](Advanced-Usage-Local-LLM)
-- 生成AI翻訳（クラウド）: 「Claude」のアプリ版（デスクトップアプリ）のインストール・ログインが必要です → 詳細は[生成AI翻訳（クラウド）](Advanced-Usage-Cloud-AI)
+- ローカルLLM翻訳: [Ollama](https://ollama.com/) ＋ 翻訳モデル（gemma3:12bモデルで本ツールの開発時点で実機検証済み）
+	- 詳細は[ローカルLLM翻訳](Advanced-Usage-Local-LLM)
+- 生成AI翻訳（クラウド）: 「Claude」のアプリ版（デスクトップアプリ）のインストール・ログインが必要です
+	- 詳細は[生成AI翻訳（クラウド）](Advanced-Usage-Cloud-AI)
 
 ## 使い方
 
@@ -72,11 +74,11 @@ AIの支援を受けつつも、実データでの動作検証を重ねながら
 SkyPatcher等、SKSEプラグインが実行時にアイテム名を書き換える方式のMOD（ESP/ESMを書き換えず、ゲーム起動時にメモリ上でレコードをパッチする仕組み）については、本ツールおよびDSD・xTranslatorを含む、静的ファイル解析ベースの翻訳ツール全般で、原理的に検知・翻訳できません。<br>
 該当MOD側が日本語化に対応していない場合、その名称は原文のまま表示されます。
 
-**例**: Sentinel - An Equipment Overhaul — SkyPatcherでアイテム名を動的に上書きしています。<br>Fur ArmorがFur Coatになるなど。
+**例**: Sentinel - An Equipment Overhaul — SkyPatcherでアイテム名を動的に上書きしています。Fur ArmorがFur Coatになるなど。
 
-## ダウンロード・ソースコード・ライセンス
+## Nexusページ・ソースコード・ライセンス
 
-- 配布版（コンパイル済み、すぐ使えます）: [Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/189369)
+- Nexusページ: [Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/189369)
 - Nexus側が検疫等で一時的にダウンロードできない場合の代替配布先: [GitHub Releases](https://github.com/LightSteps4643/SkyrimJPTranslationSupporter/releases)
 - ソースコード: [GitHubリポジトリ](https://github.com/LightSteps4643/SkyrimJPTranslationSupporter)（[Mutagen](https://github.com/Mutagen-Modding/Mutagen)（GPL-3.0）を利用しているため、本体もGPL-3.0で公開）
 - 依拠している技術・データへの謝辞: [CREDITS.md](https://github.com/LightSteps4643/SkyrimJPTranslationSupporter/blob/main/CREDITS.md)
