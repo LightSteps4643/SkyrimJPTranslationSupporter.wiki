@@ -3,11 +3,6 @@
 高品質な翻訳が必要な場合、クラウドの生成AIに翻訳させることもできます。<br>
 かなり高品質に翻訳できる印象なので、ある程度料金がかかってもOKな場合や、既に有料の生成AIプランを利用していて使用量が十分にある場合はおすすめです。
 
-1. 「設定」→「生成AI（クラウド）連携設定」を開きます。
-
-   ![生成AI（クラウド）連携設定ウィンドウ](pic/setting_ai.png)
-2. 方式を選択します。
-
 ### ■ Claude Code CLI方式（推奨）
 
 「Claude」のアプリ版（デスクトップアプリ）をインストールし、同梱されているCLI向けの`claude.exe`のパスを「claudeコマンドのパス」欄に指定します。
@@ -36,9 +31,15 @@ C:\Users\<ユーザー名>\AppData\Local\Packages\<Claude_XXXXXX>\LocalCache\Roa
 
 設定ウィンドウ ＞ 生成AI（クラウド）連携設定 で、claudeコマンドのパスを入力します。<br>設定できたらOKボタンを押します。
 
+   ![生成AI（クラウド）連携設定ウィンドウ](pic/setting_ai_annotated.png)
+
+
 ### ■ OpenAI互換API方式（現時点では未検証）
 
 OpenAI／OpenRouter／DeepSeek／Groq等、OpenAI互換の `/v1/chat/completions` を実装するサービスのエンドポイントとAPIキーを指定します。<br>設定できたらOKボタンを押します。
+
+   ![生成AI（クラウド）連携設定ウィンドウ](pic/setting_ai_openai.png)
+
 
 ### 実行
 
