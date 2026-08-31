@@ -62,9 +62,9 @@ AIの支援を受けつつも、実データでの動作検証を重ねながら
 - 生成AI翻訳（クラウド）: 「Claude」のアプリ版（デスクトップアプリ）のインストール・ログインが必要です
 	- 詳細は[生成AI翻訳（クラウド）](Advanced-Usage-Cloud-AI)
 
-## 使い方
+## マニュアル
 
-- [クイックスタート](Quick-Start) — まずはこちらから（追加設定なしで、すぐ試せる最小限の流れ）
+- [クイックスタート](Quick-Start) — まずはこちらから
 - [意味翻訳・音訳分解・簡易名前解決](Advanced-Usage-Meaning-Translit)
 - 〔Beta〕[ローカルLLM翻訳](Advanced-Usage-Local-LLM)
 - 〔Beta〕[生成AI翻訳（クラウド）](Advanced-Usage-Cloud-AI)
