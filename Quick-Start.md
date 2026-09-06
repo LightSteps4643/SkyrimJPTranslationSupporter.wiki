@@ -42,6 +42,25 @@
 
 これだけでも、既存のDSD翻訳・コミュニティ翻訳（`Translation/import`フォルダにxTranslator形式の翻訳ファイルを置いておけば自動で取り込まれます）でカバーされている範囲は、MOD上書き等により英語に戻ってしまったケース等においても日本語翻訳が反映されます。
 
+## 補足: 詳細ウィンドウの「解決方法（Notes）」列について
+
+手順7の「詳細を確認」ウィンドウには、各候補がどの方法で解決されたかを示す「解決方法（Notes）」列があります。
+
+- `AutoCorpus`系（`AutoCorpus` / `AutoCorpusDsd` / `AutoCorpusImported` / `AutoCorpusReferenceTaiyaku` / `AutoCorpusOverride` / `AutoCrossModPrecedent`）: 常時有効の「バニラコーパス」による完全一致
+- `AutoCorpusMeaning` / `AutoCorpusMeaningTranslit`: [意味翻訳](Advanced-Usage-Meaning-Translit)
+- `AutoCorpusTransliterate`: [音訳分解](Advanced-Usage-Meaning-Translit)
+- `TranslationNameFallback`: [簡易名前解決](Advanced-Usage-Meaning-Translit)
+- `TranslationLocalLlm`: 〔Beta〕[ローカルLLM翻訳](Advanced-Usage-Local-LLM)
+- `TranslationCloudLlm`: 〔Beta〕[生成AI翻訳（クラウド）](Advanced-Usage-Cloud-AI)
+- `ModifiedByUser`: 詳細ウィンドウで手動編集した
+
+末尾に`NoJapanese`が付く場合（例: `TranslationLocalLlmNoJapanese`）は、そのステージ自体は動作したものの、翻訳不要（元々日本語化する必要がない文字列）と判断されたことを示します。
+
+## 補足: 未翻訳候補から除外されたものを確認する（`excluded_candidates.txt`）
+
+「MO2再読込＆初期化」を実行すると、`PickUpTarget/excluded_candidates.txt`に、翻訳候補として抽出されなかった項目とその理由がまとめて出力されます。<br>
+「このアイテム名が翻訳対象に出てこない」といった場合、このファイルを検索すると、除外された理由（バニラ由来／既に翻訳済み／表示文字列と判定できなかった等）を確認できます。
+
 ## さらに翻訳を進めたい場合
 
 - [意味翻訳・音訳分解・簡易名前解決](Advanced-Usage-Meaning-Translit) — バニラコーパスの完全一致だけでは訳せない語彙も自動で埋めたい場合
