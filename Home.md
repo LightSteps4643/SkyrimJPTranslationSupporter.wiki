@@ -20,8 +20,18 @@ xTranslatorのようなMOD単位の翻訳エディタではなく、ロードオ
 - 複数の自動解決手法（[意味翻訳・音訳分解・簡易名前解決](Advanced-Usage-Meaning-Translit)）で、一定の翻訳をカバー
 - 〔Beta〕[生成AI翻訳（クラウド）](Advanced-Usage-Cloud-AI)・[ローカルLLM翻訳](Advanced-Usage-Local-LLM)で、自動解決できなかった候補もさらに埋められる
 
-**対応言語は英語→日本語のみです。**<br>
-意味合成・音訳等の内部ロジックが日本語文法・カタカナ表記に強く依存した設計のため、他言語への翻訳は現状サポートしていません。
+## 注意点
+
+- **対応言語は英語→日本語のみです。**
+  - 意味合成・音訳等の内部ロジックが日本語文法・カタカナ表記に強く依存した設計のため、他言語への翻訳は現状サポートしていません。
+- **対応範囲は、Mutagenで読み取れるESP/ESM/ESLプラグイン内のレコード文字列のみです。**
+  - 以下は現状サポートしておらず、翻訳の対象になりません。
+    - 音声ファイル（ボイス等）
+    - インターフェース翻訳（`Interface\Translations`配下等、MCM設定画面などプラグインレコードの外側で管理されるテキスト）
+    - Papyrusスクリプト（`.pex`）内の文字列
+- **SkyPatcher等、SKSEプラグインが実行時にアイテム名を書き換える方式のMODは検知・翻訳できません。**
+  - ESP/ESMを書き換えず、ゲーム起動時にメモリ上でレコードをパッチする仕組みのため、本ツールおよびDSD・xTranslatorを含む、静的ファイル解析ベースの翻訳ツール全般で原理的に対応不可能です。該当MOD側が日本語化に対応していない場合、その名称は原文のまま表示されます。
+  - 例: Sentinel - An Equipment Overhaul — SkyPatcherでアイテム名を動的に上書きしています。Fur ArmorがFur Coatになるなど。
 
 本ツールは、[Claude Code](https://www.anthropic.com/claude-code)（Anthropic社のAIコーディングエージェント）、および[houseCARL](https://www.nexusmods.com/skyrimspecialedition/mods/181738)（Skyrimロードオーダーのデータ層を扱うMCPツール）を活用した「バイブコーディング」で開発しています。<br>
 AIの支援を受けつつも、実データでの動作検証を重ねながら開発を進めています。
@@ -68,13 +78,6 @@ AIの支援を受けつつも、実データでの動作検証を重ねながら
 - [意味翻訳・音訳分解・簡易名前解決](Advanced-Usage-Meaning-Translit)
 - 〔Beta〕[ローカルLLM翻訳](Advanced-Usage-Local-LLM)
 - 〔Beta〕[生成AI翻訳（クラウド）](Advanced-Usage-Cloud-AI)
-
-## 既知の制限事項
-
-SkyPatcher等、SKSEプラグインが実行時にアイテム名を書き換える方式のMOD（ESP/ESMを書き換えず、ゲーム起動時にメモリ上でレコードをパッチする仕組み）については、本ツールおよびDSD・xTranslatorを含む、静的ファイル解析ベースの翻訳ツール全般で、原理的に検知・翻訳できません。<br>
-該当MOD側が日本語化に対応していない場合、その名称は原文のまま表示されます。
-
-**例**: Sentinel - An Equipment Overhaul — SkyPatcherでアイテム名を動的に上書きしています。Fur ArmorがFur Coatになるなど。
 
 ## Nexusページ・ソースコード・ライセンス
 
