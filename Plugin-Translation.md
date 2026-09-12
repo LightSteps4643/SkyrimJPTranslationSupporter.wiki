@@ -1,6 +1,10 @@
 # MOD（プラグイン）翻訳
 
-ESP/ESM/ESLプラグイン内のレコード文字列（アイテム名・説明文・パーク説明・会話文等）を対象にした、本ツール本来の翻訳機能です。[DSD (Dynamic String Distributor)](https://www.nexusmods.com/skyrimspecialedition/mods/107676)向けの翻訳ファイルを、ESP/ESMを一切改変せずに生成します。
+Skyrim JP Translation Supporterには、翻訳対象が異なる2つの独立した機能があります。<br>
+このページで説明する「MOD（プラグイン）翻訳」は、ESP/ESM/ESLプラグイン内のレコード文字列（アイテム名・説明文・パーク説明・会話文等）を翻訳する機能です。<br>
+MCM設定画面等のUIテキストを翻訳したい場合は、代わりに〔Beta〕[Interface翻訳](Interface-Translation)をご覧ください。
+
+[DSD (Dynamic String Distributor)](https://www.nexusmods.com/skyrimspecialedition/mods/107676)向けの翻訳ファイルを、ESP/ESMを一切改変せずに生成します。
 
 ## 翻訳の仕組み
 

@@ -1,7 +1,8 @@
 # Interface翻訳（β機能）
 
-`Interface\Translations`フォルダ配下（MCM設定画面が最多のユースケースですが、HUD設定・字幕・カスタムメニューの見出し等も含む、Bethesda公式の`$Key`参照方式を採用したテキストファイル）を対象とした翻訳機能です。<br>
-既存のプラグイン翻訳（ESP/ESMレコード）とは完全に独立した、専用のパイプラインです。
+Skyrim JP Translation Supporterには、翻訳対象が異なる2つの独立した機能があります。<br>
+このページで説明する「Interface翻訳」は、`Interface\Translations`フォルダ配下（MCM設定画面が最多のユースケースですが、HUD設定・字幕・カスタムメニューの見出し等も含む、Bethesda公式の`$Key`参照方式を採用したテキストファイル）を翻訳する機能です。<br>
+ESP/ESMプラグイン内のアイテム名・説明文等を翻訳したい場合は、代わりに[MOD（プラグイン）翻訳](Plugin-Translation)をご覧ください。
 
 ## 使い方
 
