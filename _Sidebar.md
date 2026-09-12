@@ -8,8 +8,6 @@
 		- [ローカルLLM翻訳](Advanced-Usage-Local-LLM)
 		- [生成AI翻訳（クラウド）](Advanced-Usage-Cloud-AI)
 	- [Interface翻訳](Interface-Translation)
-		- [ローカルLLM翻訳](Advanced-Usage-Local-LLM)
-		- [生成AI翻訳（クラウド）](Advanced-Usage-Cloud-AI)
 
 ---
 
