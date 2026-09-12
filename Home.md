@@ -76,10 +76,11 @@ AIの支援を受けつつも、実データでの動作検証を重ねながら
 ## マニュアル
 
 - [クイックスタート](Quick-Start) — まずはこちらから
+- [MOD（プラグイン）翻訳](Plugin-Translation)
+  - [意味翻訳・音訳分解・簡易名前解決](Advanced-Usage-Meaning-Translit)
+  - 〔Beta〕[ローカルLLM翻訳](Advanced-Usage-Local-LLM)
+  - 〔Beta〕[生成AI翻訳（クラウド）](Advanced-Usage-Cloud-AI)
 - 〔Beta〕[Interface翻訳](Interface-Translation) — MCM設定画面等のUIテキストを翻訳したい場合
-- [意味翻訳・音訳分解・簡易名前解決](Advanced-Usage-Meaning-Translit)
-- 〔Beta〕[ローカルLLM翻訳](Advanced-Usage-Local-LLM)
-- 〔Beta〕[生成AI翻訳（クラウド）](Advanced-Usage-Cloud-AI)
 
 ## Nexusページ・ソースコード・ライセンス
 
