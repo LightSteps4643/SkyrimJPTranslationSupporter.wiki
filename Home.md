@@ -16,7 +16,7 @@ xTranslatorのようなMOD単位の翻訳エディタではなく、ロードオ
 - **MOD横断でロードオーダー全体の翻訳状況を自動把握**
 - 出力はDSD形式で、ESP非改変・非破壊・導入や削除が容易
 - **既存のDSD翻訳・xTranslatorコミュニティ翻訳ファイルを自動的に取り込み、MOD上書きにより英語に戻ってしまっているケースも日本語に再翻訳する**
-- **[Skyrim Special Edition Mod データベース](https://skyrimspecialedition.2game.info)等で公開されているxTranslator用の翻訳ファイルを`Translation/import`フォルダに置いておくだけで、個別にxTranslatorを実行することなく、一括でDSDファイルとして生成・反映できる**
+- **[Skyrim Special Edition Mod データベース](https://skyrimspecialedition.2game.info)等で公開されているxTranslator用の翻訳ファイルを`import/plugin`フォルダに置いておくだけで、個別にxTranslatorを実行することなく、一括でDSDファイルとして生成・反映できる**
 - 複数の自動解決手法（[意味翻訳・音訳分解・簡易名前解決](Advanced-Usage-Meaning-Translit)）で、一定の翻訳をカバー
 - 〔Beta〕[生成AI翻訳（クラウド）](Advanced-Usage-Cloud-AI)・[ローカルLLM翻訳](Advanced-Usage-Local-LLM)で、自動解決できなかった候補もさらに埋められる
 - 〔Beta〕[Interface翻訳](Interface-Translation)で、MCM設定画面等のUIテキスト（`Interface\Translations`）も翻訳可能
@@ -68,7 +68,7 @@ AIの支援を受けつつも、実データでの動作検証を重ねながら
 
 ### 〔Beta機能を使う場合のみ、追加で必要〕
 
-- ローカルLLM翻訳: [Ollama](https://ollama.com/) ＋ 翻訳モデル（gemma3:12bモデルで本ツールの開発時点で実機検証済み）
+- ローカルLLM翻訳: [Ollama](https://ollama.com/) ＋ 翻訳モデル（gemma4:26bを推奨。本ツールの開発時点で実機検証済み）
 	- 詳細は[ローカルLLM翻訳](Advanced-Usage-Local-LLM)
 - 生成AI翻訳（クラウド）: 「Claude」のアプリ版（デスクトップアプリ）のインストール・ログインが必要です
 	- 詳細は[生成AI翻訳（クラウド）](Advanced-Usage-Cloud-AI)

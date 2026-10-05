@@ -16,9 +16,9 @@
 
    ![MO2再読込＆初期化後のプラグイン一覧](pic/MO2_load_and_init_annotated.png)
    
-4. （任意・おすすめ）[Skyrim Special Edition Mod データベース](https://skyrimspecialedition.2game.info)等で公開されているxTranslator用の翻訳ファイル（.xml）をお持ちの場合、`Translation/import`フォルダに置いてから「MO2再読込＆初期化」をやり直すと、自動的に取り込まれます。<br>該当MODについて、個別にxTranslatorを起動してインポート作業をする必要はありません。
+4. （任意・おすすめ）[Skyrim Special Edition Mod データベース](https://skyrimspecialedition.2game.info)等で公開されているxTranslator用の翻訳ファイル（.xml）をお持ちの場合、`import/plugin`フォルダに置いてから「MO2再読込＆初期化」をやり直すと、自動的に取り込まれます。<br>該当MODについて、個別にxTranslatorを起動してインポート作業をする必要はありません。
 
-   `Translation/import`フォルダは、「xTranslator翻訳XMLインポートフォルダを開く」ボタンからも開けます。
+   `import/plugin`フォルダは、「xTranslator翻訳XMLインポートフォルダを開く」ボタンからも開けます。
 
    このタイミングでxTranslator用翻訳ファイルを新規に導入した場合、再度「MO2再読込＆初期化」を実行してください。<br>単に投入するだけでは、翻訳状況の再読み込みはされません。
    
@@ -40,21 +40,21 @@
 
    MO2で「空のMODを作成」→ 作成されたMODを右クリックして「エクスプローラで開く」→ `out`フォルダの中身を、作成されたMODのフォルダにコピー＆ペースト
 
-これだけでも、既存のDSD翻訳・コミュニティ翻訳（`Translation/import`フォルダにxTranslator形式の翻訳ファイルを置いておけば自動で取り込まれます）でカバーされている範囲は、MOD上書き等により英語に戻ってしまったケース等においても日本語翻訳が反映されます。
+これだけでも、既存のDSD翻訳・コミュニティ翻訳（`import/plugin`フォルダにxTranslator形式の翻訳ファイルを置いておけば自動で取り込まれます）でカバーされている範囲は、MOD上書き等により英語に戻ってしまったケース等においても日本語翻訳が反映されます。
 
 ## 補足: 詳細ウィンドウの「解決方法（Notes）」列について
 
 手順7の「詳細を確認」ウィンドウには、各候補がどの方法で解決されたかを示す「解決方法（Notes）」列があります。
 
-- `AutoCorpus`系（`AutoCorpus` / `AutoCorpusDsd` / `AutoCorpusImported` / `AutoCorpusReferenceTaiyaku` / `AutoCorpusOverride` / `AutoCrossModPrecedent`）: 常時有効の「バニラコーパス」による完全一致
-- `AutoCorpusMeaning` / `AutoCorpusMeaningTranslit`: [意味翻訳](Advanced-Usage-Meaning-Translit)
-- `AutoCorpusTransliterate`: [音訳分解](Advanced-Usage-Meaning-Translit)
-- `TranslationNameFallback`: [簡易名前解決](Advanced-Usage-Meaning-Translit)
-- `TranslationLocalLlm`: 〔Beta〕[ローカルLLM翻訳](Advanced-Usage-Local-LLM)
-- `TranslationCloudLlm`: 〔Beta〕[生成AI翻訳（クラウド）](Advanced-Usage-Cloud-AI)
-- `ModifiedByUser`: 詳細ウィンドウで手動編集した
+- `SJPTS_AutoCorpus`系（`SJPTS_AutoCorpus` / `SJPTS_AutoCorpusDsd` / `SJPTS_AutoCorpusImported` / `SJPTS_AutoCorpusReferenceTaiyaku` / `SJPTS_AutoCorpusOverride` / `SJPTS_AutoCrossModPrecedent`）: 常時有効の「バニラコーパス」による完全一致
+- `SJPTS_AutoCorpusMeaning` / `SJPTS_AutoCorpusMeaningTranslit`: [意味翻訳](Advanced-Usage-Meaning-Translit)
+- `SJPTS_AutoCorpusTransliterate`: [音訳分解](Advanced-Usage-Meaning-Translit)
+- `SJPTS_TranslationNameFallback`: [簡易名前解決](Advanced-Usage-Meaning-Translit)
+- `SJPTS_TranslationLocalLlm`: 〔Beta〕[ローカルLLM翻訳](Advanced-Usage-Local-LLM)
+- `SJPTS_TranslationCloudLlm`: 〔Beta〕[生成AI翻訳（クラウド）](Advanced-Usage-Cloud-AI)
+- `SJPTS_ModifiedByUser`: 詳細ウィンドウで手動編集した
 
-末尾に`NoJapanese`が付く場合（例: `TranslationLocalLlmNoJapanese`）は、そのステージ自体は動作したものの、翻訳不要（元々日本語化する必要がない文字列）と判断されたことを示します。
+末尾に`NoJapanese`が付く場合（例: `SJPTS_TranslationLocalLlmNoJapanese`）は、そのステージ自体は動作したものの、翻訳不要（元々日本語化する必要がない文字列）と判断されたことを示します。
 
 ## 補足: 未翻訳候補から除外されたものを確認する（`excluded_candidates.txt`）
 

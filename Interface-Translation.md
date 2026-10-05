@@ -12,9 +12,9 @@ ESP/ESMプラグイン内のアイテム名・説明文等を翻訳したい場�
 
 3. 「MO2対象Interfaceフォルダ読込み＆初期化」を押すと、対応MODの一覧と翻訳状況（全体件数・未翻訳件数・翻訳率）が表示されます
 
-4. （任意）ユーザーが用意した翻訳ファイル（`$Key`と訳文をタブ区切りにした`*_japanese.txt`）がある場合、`InterfaceText/Translation/import`フォルダに置いてから「MO2対象Interfaceフォルダ読込み＆初期化」をやり直すと、自動的に取り込まれます（MOD自身が持つ`_japanese.txt`より優先されます）。
+4. （任意）ユーザーが用意した翻訳ファイル（`$Key`と訳文をタブ区切りにした`*_japanese.txt`）がある場合、`import/interface`フォルダに置いてから「MO2対象Interfaceフォルダ読込み＆初期化」をやり直すと、自動的に取り込まれます（MOD自身が持つ`_japanese.txt`より優先されます）。
 
-   `InterfaceText/Translation/import`フォルダは、「importフォルダを開く」ボタンからも開けます。
+   `import/interface`フォルダは、「importフォルダを開く」ボタンからも開けます。
 
 5. 翻訳したいMODにチェックを入れます
 
