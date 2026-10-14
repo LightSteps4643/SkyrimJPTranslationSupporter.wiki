@@ -33,7 +33,7 @@ xTranslatorのようなMOD単位の翻訳エディタではなく、ロードオ
     - DLLに直接書かれた文字列
 - [Interface翻訳](Interface-Translation)は、`Interface\Translations`配下（MCM設定画面等、プラグインレコードの外側で管理されるテキスト）を対象にした、独立した翻訳機能です。対象外のケースは[Interface翻訳](Interface-Translation)のページを参照してください。
 - **〔β〕SkyPatcherの`.ini`による名前の書き換えには、一部対応しています。**
-  - SkyPatcherは、ESP/ESMを書き換えず、ゲーム起動時にレコードをパッチする仕組みです。このため、DSDで日本語化した名前が、起動時に英語へ戻されてしまうことがあります（例: Sentinel - An Equipment Overhaulの改名、Mark Unique Itemsが付ける`*`付きの名前）。
+  - SkyPatcherは、ESP/ESMを書き換えず、ゲーム起動時にレコードをパッチする仕組みです。このため、DSDで日本語化した名前が、起動時に、`.ini`に書かれた名前（多くは英語）へ書き換えられてしまうことがあります。
   - 本ツールは、SkyPatcherの`.ini`の名前の行を翻訳し、元の`.ini`を書き換えずに、翻訳版を別ファイルとして出力します。対象は、名前を書き換えられる14種類のレコードです。詳しくは[SkyPatcher翻訳](Plugin-Translation#skypatcher翻訳β)を参照してください。
   - **SKSEプラグイン自身の`.ini`による文言の設定、Papyrusスクリプトによる名前の設定は、対象外です。** これらの名称は、該当MOD側が日本語化に対応していなければ、原文のまま表示されます。
 
