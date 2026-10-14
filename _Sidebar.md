@@ -6,7 +6,7 @@
 	- [MOD（プラグイン）翻訳](Plugin-Translation)
 		- [意味翻訳・音訳分解・簡易名前解決](Advanced-Usage-Meaning-Translit)
 		- [ローカルLLM翻訳](Advanced-Usage-Local-LLM)
-		- [生成AI翻訳（クラウド）](Advanced-Usage-Cloud-AI)
+		- [クラウドLLM翻訳](Advanced-Usage-Cloud-AI)
 	- [Interface翻訳](Interface-Translation)
 
 ---

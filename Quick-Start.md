@@ -32,9 +32,10 @@
 
    ![詳細を確認ウィンドウ](pic/translation_detail.png)
    
-8. 内容に問題なければ「DSDファイル生成」を押すと、`out`フォルダにDSD形式の翻訳データが出力されます
+8. 内容に問題なければ「出力ファイル生成」を押すと、`out`フォルダにDSD形式の翻訳データが出力されます
 
-   `out`フォルダは、「DSD出力フォルダを開く」ボタンでもエクスプローラで閲覧できます。
+   `out`フォルダは、「出力フォルダを開く」ボタンでもエクスプローラで閲覧できます。<br>
+   SkyPatcherの`.ini`を翻訳した場合（[SkyPatcher翻訳](Plugin-Translation#skypatcher翻訳β)）は、同じ`out`フォルダに、SkyPatcher用の`.ini`も出力されます。
    
 9. 出力された`out`フォルダの中身を、新規MODとしてMO2に導入してください（最も高い優先度を推奨）
 
@@ -50,8 +51,8 @@
 - `SJPTS_AutoCorpusMeaning` / `SJPTS_AutoCorpusMeaningTranslit`: [意味翻訳](Advanced-Usage-Meaning-Translit)
 - `SJPTS_AutoCorpusTransliterate`: [音訳分解](Advanced-Usage-Meaning-Translit)
 - `SJPTS_TranslationNameFallback`: [簡易名前解決](Advanced-Usage-Meaning-Translit)
-- `SJPTS_TranslationLocalLlm`: 〔Beta〕[ローカルLLM翻訳](Advanced-Usage-Local-LLM)
-- `SJPTS_TranslationCloudLlm`: 〔Beta〕[生成AI翻訳（クラウド）](Advanced-Usage-Cloud-AI)
+- `SJPTS_TranslationLocalLlm`: [ローカルLLM翻訳](Advanced-Usage-Local-LLM)
+- `SJPTS_TranslationCloudLlm`: [クラウドLLM翻訳](Advanced-Usage-Cloud-AI)
 - `SJPTS_ModifiedByUser`: 詳細ウィンドウで手動編集した
 
 末尾に`NoJapanese`が付く場合（例: `SJPTS_TranslationLocalLlmNoJapanese`）は、そのステージ自体は動作したものの、翻訳不要（元々日本語化する必要がない文字列）と判断されたことを示します。
@@ -64,5 +65,6 @@
 ## さらに翻訳を進めたい場合
 
 - [意味翻訳・音訳分解・簡易名前解決](Advanced-Usage-Meaning-Translit) — バニラコーパスの完全一致だけでは訳せない語彙も自動で埋めたい場合
-- 〔Beta〕[ローカルLLM翻訳](Advanced-Usage-Local-LLM)
-- 〔Beta〕[生成AI翻訳（クラウド）](Advanced-Usage-Cloud-AI) — より高品質な翻訳が必要な場合
+- [ローカルLLM翻訳](Advanced-Usage-Local-LLM)
+- [クラウドLLM翻訳](Advanced-Usage-Cloud-AI)
+- 〔β〕[SkyPatcher翻訳](Plugin-Translation#skypatcher翻訳β) — SkyPatcherの`.ini`が書き換える名前（アイテム名・NPC名）も翻訳したい場合

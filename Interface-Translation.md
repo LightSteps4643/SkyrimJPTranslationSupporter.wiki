@@ -1,12 +1,12 @@
-# Interface翻訳（β機能）
+# Interface翻訳
 
 Skyrim JP Translation Supporterには、翻訳対象が異なる2つの独立した機能があります。<br>
 このページで説明する「Interface翻訳」は、`Interface\Translations`フォルダ配下（MCM設定画面が最多のユースケースですが、HUD設定・字幕・カスタムメニューの見出し等も含む、Bethesda公式の`$Key`参照方式を採用したテキストファイル）を翻訳する機能です。<br>
-ESP/ESMプラグイン内のアイテム名・説明文等を翻訳したい場合は、代わりに[MOD（プラグイン）翻訳](Plugin-Translation)をご覧ください。
+ESP/ESMプラグイン内のアイテム名・説明文等や、SkyPatcherの`.ini`が書き換える名前を翻訳したい場合は、代わりに[MOD（プラグイン）翻訳](Plugin-Translation)をご覧ください。
 
 ## 使い方
 
-1. GUIの「Interface翻訳(β機能)」タブを開きます
+1. GUIの「Interface翻訳」タブを開きます
 
 2. 「設定」から、MO2インスタンスフォルダを指定します（プラグイン翻訳と共通の設定です。既に指定済みの場合は不要です）
 
@@ -18,7 +18,7 @@ ESP/ESMプラグイン内のアイテム名・説明文等を翻訳したい場�
 
 5. 翻訳したいMODにチェックを入れます
 
-6. **「Beta機能: ローカルLLM翻訳」または「Beta機能: 生成AI翻訳（クラウド）」のいずれかを有効にします。**
+6. **「ローカルLLM翻訳」または「クラウドLLM翻訳」のいずれかを有効にします。**
 
    プラグイン翻訳には常時有効な「バニラコーパス」（バニラ本体・DSD・公式ローカライズ由来の完全一致訳）による自動解決がありますが、Interface翻訳にはこれに相当する仕組みがありません。**いずれかのAI翻訳を有効にしないと、「翻訳実行」を押しても実質何も翻訳されません**（既存の`_japanese.txt`・importフォルダの内容がそのまま使われるだけです）。
 
@@ -43,4 +43,4 @@ ESP/ESMプラグイン内のアイテム名・説明文等を翻訳したい場�
 
 ## さらに翻訳を進めたい場合
 
-Interface翻訳でも、プラグイン翻訳と共通の設定で〔Beta〕[ローカルLLM翻訳](Advanced-Usage-Local-LLM)・〔Beta〕[生成AI翻訳（クラウド）](Advanced-Usage-Cloud-AI)が利用できます。
+Interface翻訳でも、プラグイン翻訳と共通の設定で[ローカルLLM翻訳](Advanced-Usage-Local-LLM)・[クラウドLLM翻訳](Advanced-Usage-Cloud-AI)が利用できます。
