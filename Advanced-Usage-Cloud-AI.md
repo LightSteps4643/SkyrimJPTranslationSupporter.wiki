@@ -5,26 +5,38 @@
 
 ### ■ Claude Code CLI方式（推奨）
 
-「Claude」のアプリ版（デスクトップアプリ）をインストールし、同梱されているCLI向けの`claude.exe`のパスを「claudeコマンドのパス」欄に指定します。
+Claude Code（CLI）を、公式のネイティブ版の方法でインストールし、`claude.exe`のパスを「claudeコマンドのパス」欄に指定します。
 
-作者の環境では、`claude.exe`は以下にありました。
+Windows PowerShellで、以下を入力してインストールします（詳細は、公式の[Advanced setup](https://code.claude.com/docs/en/setup)を参照してください）。
 
 ```
-C:\Users\<ユーザー名>\AppData\Local\Packages\<Claude_XXXXXX>\LocalCache\Roaming\Claude\claude-code\2.1.237\claude.exe
+irm https://claude.ai/install.ps1 | iex
 ```
 
-`<ユーザー名>`および`<Claude_XXXXXX>`は環境ごとに差異があると思いますので、確認の上設定してください。
+インストールされた`claude.exe`は、通常、以下にあります。
 
-Windows PowerShellで、以下を入力し、SkyrimJPTranslationSupporterのフォルダに移動します。
+```
+C:\Users\<ユーザー名>\.local\bin\claude.exe
+```
+
+`<ユーザー名>`は環境ごとに違いますので、確認の上設定してください。PowerShellで以下を入力すると、場所とバージョンを確認できます。
+
+```
+& "$env:USERPROFILE\.local\bin\claude.exe" --version
+```
+
+インストール先が、PATHに入っていない場合があります（`claude`とだけ入力しても、見つからない場合）。このときは、フルパスで指定してください。すでに別の方法でClaude Codeを入れている場合は、その`claude.exe`のパスを指定してもかまいません。
+
+続けて、Windows PowerShellで、以下を入力し、SkyrimJPTranslationSupporterのフォルダに移動します。
 
 ```
 cd <SkyrimJPTranslationSupporterのパス>
 ```
 
-続けて、上記の`claude.exe`のパスを用いてログインを行います。
+そのうえで、上記の`claude.exe`のパスを用いてログインを行います。
 
 ```
-C:\Users\<ユーザー名>\AppData\Local\Packages\<Claude_XXXXXX>\LocalCache\Roaming\Claude\claude-code\2.1.237\claude.exe /login
+& "$env:USERPROFILE\.local\bin\claude.exe" /login
 ```
 
 と入力してEnterキーを押すと、Claude（CLI版）が動きます。<br>適宜入力し、Anthropicアカウントでのログインを進めてください。<br>ログインが終わればOKです。
